@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e8ff"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    <mask id="slot-cutout">
+      <rect width="1200" height="1800" fill="white"/>
+      <rect x="72" y="90" width="510" height="711" rx="16" fill="black"/>
+      <rect x="618" y="90" width="510" height="711" rx="16" fill="black"/>
+      <rect x="72" y="837" width="510" height="711" rx="16" fill="black"/>
+      <rect x="618" y="837" width="510" height="711" rx="16" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#slot-cutout)">
+    <rect width="1200" height="1800" fill="url(#bg)"/>
+    <rect x="0" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="80" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="160" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="240" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="320" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="400" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="480" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="560" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="640" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="720" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="800" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="880" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="960" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="1040" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="1120" y="0" width="40" height="1800" fill="#ffffff" opacity="0.22"/><rect x="0" y="0" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="80" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="160" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="240" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="320" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="400" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="480" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="560" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="640" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="720" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="800" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="880" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="960" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1040" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1120" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1200" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1280" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1360" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1440" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1520" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1600" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1680" width="1200" height="40" fill="#ffffff" opacity="0.22"/><rect x="0" y="1760" width="1200" height="40" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <rect x="72" y="90" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="90" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="72" y="837" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="837" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="600" y="1689" text-anchor="middle" fill="#6b21a8" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="48">SWEET MACARON 2X2</text>
+  <text x="600" y="1727" text-anchor="middle" fill="#6b21a8" opacity="0.78" font-family="monospace" font-weight="600" font-size="30">MACARON PARIS</text>
+</svg>

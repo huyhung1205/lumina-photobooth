@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f0abfc"/>
+    </linearGradient>
+    <mask id="slot-cutout">
+      <rect width="1200" height="1800" fill="white"/>
+      <rect x="72" y="90" width="510" height="711" rx="16" fill="black"/>
+      <rect x="618" y="90" width="510" height="711" rx="16" fill="black"/>
+      <rect x="72" y="837" width="510" height="711" rx="16" fill="black"/>
+      <rect x="618" y="837" width="510" height="711" rx="16" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#slot-cutout)">
+    <rect width="1200" height="1800" fill="url(#bg)"/>
+    
+        <rect x="24" y="24" width="1152" height="1752" rx="28" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.65"/>
+        <circle cx="983.9999999999999" cy="144" r="144" fill="#ffffff" opacity="0.35"/>
+      
+  </g>
+  <rect x="72" y="90" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="90" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="72" y="837" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="837" width="510" height="711" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="600" y="1689" text-anchor="middle" fill="#1e1b4b" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="48">GLASSMORPHISM FROST</text>
+  <text x="600" y="1727" text-anchor="middle" fill="#1e1b4b" opacity="0.78" font-family="monospace" font-weight="600" font-size="30">FROST STUDIO</text>
+</svg>

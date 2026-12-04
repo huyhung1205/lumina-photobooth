@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <mask id="slot-cutout">
+      <rect width="1200" height="1800" fill="white"/>
+      <rect x="72" y="90" width="510" height="711" rx="6" fill="black"/>
+      <rect x="618" y="90" width="510" height="711" rx="6" fill="black"/>
+      <rect x="72" y="837" width="510" height="711" rx="6" fill="black"/>
+      <rect x="618" y="837" width="510" height="711" rx="6" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#slot-cutout)">
+    <rect width="1200" height="1800" fill="url(#bg)"/>
+    <rect x="14" y="40" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="40" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="130" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="130" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="220" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="220" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="310" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="310" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="400" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="400" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="490" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="490" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="580" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="580" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="670" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="670" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="760" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="760" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="850" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="850" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="940" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="940" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1030" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1030" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1120" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1120" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1210" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1210" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1300" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1300" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1390" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1390" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1480" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1480" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1570" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1570" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1660" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1660" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="14" y="1750" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/><rect x="1164" y="1750" width="22" height="36" rx="5" fill="#fb7185" opacity="0.8"/>
+  </g>
+  <rect x="72" y="90" width="510" height="711" rx="6" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="618" y="90" width="510" height="711" rx="6" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="72" y="837" width="510" height="711" rx="6" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <rect x="618" y="837" width="510" height="711" rx="6" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="600" y="1689" text-anchor="middle" fill="#fb7185" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="48">CINESTILL 800T</text>
+  <text x="600" y="1727" text-anchor="middle" fill="#fb7185" opacity="0.78" font-family="monospace" font-weight="600" font-size="30">CINESTILL 800T</text>
+</svg>

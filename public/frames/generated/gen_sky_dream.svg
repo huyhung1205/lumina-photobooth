@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 2400" width="800" height="2400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <mask id="slot-cutout">
+      <rect width="800" height="2400" fill="white"/>
+      <rect x="64" y="96" width="672" height="468" rx="16" fill="black"/>
+      <rect x="64" y="612" width="672" height="468" rx="16" fill="black"/>
+      <rect x="64" y="1128" width="672" height="468" rx="16" fill="black"/>
+      <rect x="64" y="1644" width="672" height="468" rx="16" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#slot-cutout)">
+    <rect width="800" height="2400" fill="url(#bg)"/>
+    
+        <rect x="20" y="20" width="760" height="2360" rx="20" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="12 10" opacity="0.35"/>
+      
+  </g>
+  <rect x="64" y="96" width="672" height="468" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="64" y="612" width="672" height="468" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="64" y="1128" width="672" height="468" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="64" y="1644" width="672" height="468" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="400" y="2256" text-anchor="middle" fill="#0369a1" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="32">SKY CLOUD DREAM</text>
+  <text x="400" y="2294" text-anchor="middle" fill="#0369a1" opacity="0.78" font-family="monospace" font-weight="600" font-size="20">CLOUDY DAY</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#701a75"/>
+    </linearGradient>
+    <mask id="slot-cutout">
+      <rect width="1200" height="1800" fill="white"/>
+      <rect x="72" y="90" width="510" height="474" rx="16" fill="black"/>
+      <rect x="618" y="90" width="510" height="474" rx="16" fill="black"/>
+      <rect x="72" y="600" width="510" height="474" rx="16" fill="black"/>
+      <rect x="618" y="600" width="510" height="474" rx="16" fill="black"/>
+      <rect x="72" y="1110" width="510" height="474" rx="16" fill="black"/>
+      <rect x="618" y="1110" width="510" height="474" rx="16" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#slot-cutout)">
+    <rect width="1200" height="1800" fill="url(#bg)"/>
+    
+        <path d="M 0 270 L 1200 90 M 0 1530 L 1200 1350" stroke="#e879f9" stroke-width="2" opacity="0.25"/>
+        <polygon points="120,54 132,81 156,90 132,99 120,126.00000000000001 108,99 84.00000000000001,90 108,81" fill="#e879f9" opacity="0.9"/>
+        <polygon points="1080,1656 1092,1683 1116,1692 1092,1701 1080,1728 1068,1701 1044,1692 1068,1683" fill="#e879f9" opacity="0.9"/>
+      
+  </g>
+  <rect x="72" y="90" width="510" height="474" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="90" width="510" height="474" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="72" y="600" width="510" height="474" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="600" width="510" height="474" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="72" y="1110" width="510" height="474" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <rect x="618" y="1110" width="510" height="474" rx="16" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <text x="600" y="1689" text-anchor="middle" fill="#e879f9" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="48">HOLO CYBER 2X3</text>
+  <text x="600" y="1727" text-anchor="middle" fill="#e879f9" opacity="0.78" font-family="monospace" font-weight="600" font-size="30">CYBER BUTTERFLY</text>
+</svg>
